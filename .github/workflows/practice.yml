@@ -1,0 +1,15 @@
+name: Node CI
+
+on:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Installing Dependencies
+        run: echo "Installing Dependencies"
+
+      - name: Running Test
+        run: echo "Running Test"
