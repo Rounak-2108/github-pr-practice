@@ -4,7 +4,7 @@ const assert = require('node:assert');
 const add = require('./index');
 
 test('should add two numbers correctly', () => {
-    assert.strictEqual(add(10, 20), 30);
+    assert.strictEqual(add(10, 20), 31);
 });
 
 test('should handle zero correctly', () =>{
